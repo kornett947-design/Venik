@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кафе-кондитерская «Сладкая жизнь»</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 1. Шапка с лого и меню -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">🍰</div>
+                <h1>Сладкая жизнь</h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-item">Главная</a></li>
+                    <li><a href="#hits" class="nav-item">Наши хиты</a></li>
+                    <li><a href="#menu" class="nav-item">Меню</a></li>
+                    <li><a href="#about" class="nav-item">Почему мы?</a></li>
+                    <li><a href="#contacts" class="nav-item">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Большое фото (hero) -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Десерты, от которых становится тепло на душе</h2>
+                <p>Наслаждайтесь самыми вкусными десертами, приготовленными с любовью</p>
+                <a href="#menu" class="btn">Посмотреть меню</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Блок "Наши хиты" -->
+    <section class="hits-section" id="hits">
+        <div class="container">
+            <h2 class="section-title">Наши хиты</h2>
+            <div class="hits-container">
+                <div class="hit-card">
+                    <div class="hit-image">
+                        <img src="https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_68b3e74c83786b0821a37b9a_68b3eeab75b77f7398ec3646/scale_1200" alt="Торт Наполеон">
+                    </div>
+                    <h3>Торт "Наполеон"</h3>
+                    <p>Нежные слои теста с заварным кремом</p>
+                    <span class="price">450 руб.</span>
+                </div>
+                <div class="hit-card">
+                    <div class="hit-image">
+                        <img src="https://i.pinimg.com/originals/2e/33/99/2e339965e117d2e3689265089c6cfc6b.jpg" alt="Эклеры">
+                    </div>
+                    <h3>Шоколадные эклеры</h3>
+                    <p>Воздушное заварное тесто с кремом</p>
+                    <span class="price">180 руб.</span>
+                </div>
+                <div class="hit-card">
+                    <div class="hit-image">
+                        <img src="https://frankfurt2.apollo.olxcdn.com/v1/files/gu3uayn7miz31-KZ/image" alt="Макаруны">
+                    </div>
+                    <h3>Макаруны</h3>
+                    <p>Французское пирожное с начинкой</p>
+                    <span class="price">120 руб./шт</span>
+                </div>
+                <div class="hit-card">
+                    <div class="hit-image">
+                        <img src="https://cdn.images.express.co.uk/img/dynamic/14/1200x630/5551957.jpg" alt="Чизкейк">
+                    </div>
+                    <h3>Чизкейк Нью-Йорк</h3>
+                    <p>Классический с ягодным соусом</p>
+                    <span class="price">380 руб.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Блок "Меню" с таблицей -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h2 class="section-title">Наше меню</h2>
+            <div class="menu-table-container">
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Десерт</th>
+                            <th>Описание</th>
+                            <th>Цена</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Тирамису</td>
+                            <td>Итальянский десерт с кофейной пропиткой</td>
+                            <td>350 руб.</td>
+                        </tr>
+                        <tr>
+                            <td>Красный бархат</td>
+                            <td>Нежный бисквит с крем-чизом</td>
+                            <td>320 руб.</td>
+                        </tr>
+                        <tr>
+                            <td>Медовик</td>
+                            <td>Медовый торт со сметанным кремом</td>
+                            <td>300 руб.</td>
+                        </tr>
+                        <tr>
+                            <td>Эклеры</td>
+                            <td>Заварные пирожные с кремом</td>
+                            <td>180 руб.</td>
+                        </tr>
+                        <tr>
+                            <td>Круассаны</td>
+                            <td>Слоеная выпечка с начинкой</td>
+                            <td>150 руб.</td>
+                        </tr>
+                        <tr>
+                            <td>Макаруны</td>
+                            <td>Французские пирожные</td>
+                            <td>120 руб./шт</td>
+                        </tr>
+                        <tr>
+                            <td>Панна-котта</td>
+                            <td>Сливочный десерт с ягодами</td>
+                            <td>280 руб.</td>
+                        </tr>
+                        <tr>
+                            <td>Штрудель</td>
+                            <td>Слоеный пирог с яблоками</td>
+                            <td>250 руб.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Альтернативный вариант с точками-пунктирами -->
+            <div class="menu-dotted">
+                <h3>Популярные позиции</h3>
+                <div class="menu-item">
+                    <span class="menu-name">Торт "Прага"</span>
+                    <span class="menu-dots"></span>
+                    <span class="menu-price">400 руб.</span>
+                </div>
+                <div class="menu-item">
+                    <span class="menu-name">Наполеон</span>
+                    <span class="menu-dots"></span>
+                    <span class="menu-price">450 руб.</span>
+                </div>
+                <div class="menu-item">
+                    <span class="menu-name">Птичье молоко</span>
+                    <span class="menu-dots"></span>
+                    <span class="menu-price">370 руб.</span>
+                </div>
+                <div class="menu-item">
+                    <span class="menu-name">Эклер шоколадный</span>
+                    <span class="menu-dots"></span>
+                    <span class="menu-price">180 руб.</span>
+                </div>
+                <div class="menu-item">
+                    <span class="menu-name">Макарун клубничный</span>
+                    <span class="menu-dots"></span>
+                    <span class="menu-price">120 руб.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Блок "Почему мы?" с иконками -->
+    <section class="why-section" id="about">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас?</h2>
+            <div class="why-container">
+                <div class="why-card">
+                    <div class="why-icon">★</div>
+                    <h3>Свежие продукты</h3>
+                    <p>Используем только свежие и натуральные ингредиенты</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">♥</div>
+                    <h3>Домашняя атмосфера</h3>
+                    <p>Уютная обстановка и внимание к каждому гостю</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">☕</div>
+                    <h3>Свой рецепт</h3>
+                    <p>Авторские рецепты, проверенные временем</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Подвал -->
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Кафе-кондитерская «Сладкая жизнь»</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Сладкая, д. 15</p>
+                        <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                        <p><i class="fas fa-clock"></i> Пн-Пт: 8:00-22:00, Сб-Вс: 9:00-23:00</p>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h3>Мы в соцсетях</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/VK.com-logo.svg" alt="VK"></a>
+                        <a href="#" class="social-icon"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram"></a>
+                        <a href="#" class="social-icon"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram"></a>
+                        <a href="#" class="social-icon"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Кафе-кондитерская «Сладкая жизнь». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
